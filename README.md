@@ -17,3 +17,7 @@ These notes feed how I coach agents: fewer scripts, more habits. Hear the whole 
 ## Scope
 
 Drawn from retention and escalations work in telecom, with parallels tracked in financial services support, where the stakes of being misunderstood are higher and the same mechanics apply.
+
+## The product lens
+
+Escalations are the loudest user research a company gets for free. Every case is a recorded failure of a flow, a message or an expectation set earlier. This project treats them that way: not as difficult customers, but as product feedback with a person attached.
